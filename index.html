@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>亚里士多德 - 哲学与科学的巨匠</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        .section {
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        .biography {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+        }
+        .biography-img {
+            width: 250px;
+            height: 300px;
+            background-color: #e0e0e0;
+            border-radius: 8px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        .biography-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .theory-list {
+            list-style: none;
+        }
+        .theory-list li {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .theory-list li::before {
+            content: "•";
+            color: #3498db;
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -5px;
+        }
+        .quote {
+            background-color: #ecf0f1;
+            padding: 1.5rem;
+            border-left: 4px solid #3498db;
+            margin: 1.5rem 0;
+            font-style: italic;
+        }
+        .works-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .work-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 1.2rem;
+            transition: box-shadow 0.3s ease;
+        }
+        .work-card:hover {
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+        .work-card h3 {
+            color: #3498db;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .work-card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .biography {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>亚里士多德 (Aristotle, 公元前384-前322)</h1>
+        <p>古希腊哲学家、科学家 | 西方思想的奠基人之一 | 百科全书式的学者</p >
+    </header>
+
+    <div class="container">
+        <section class="section biography-section">
+            <h2>人物生平</h2>
+            <div class="biography">
+                <img src="C:\Users\ASUS\Desktop\d6ca7bcb0a46f21f5ad2b2f55d7fb76e0d33ae19.webp"alt=“亚里士多德”>
+                    亚里士多德雕像<br>（本地图片占位）
+                </div>
+                <div class="biography-text">
+                    <p>亚里士多德出生于古希腊北部斯塔吉拉城，父亲是马其顿国王的御医，这为他早年接触自然科学奠定了基础。</p >
+                    <p>17岁时，他前往雅典进入<strong>柏拉图学园</strong>学习，师从柏拉图长达20年，被誉为“学园之灵”。柏拉图去世后，他离开雅典，游历小亚细亚等地，并担任马其顿王子<strong>亚历山大</strong>的老师。</p >
+                    <p>公元前335年，亚里士多德重返雅典，创办<strong>吕克昂学园</strong>，其学派被称为“逍遥学派”——因他常与学生边散步边讲学而得名。公元前323年，亚历山大去世后，雅典反马其顿情绪高涨，亚里士多德因“不敬神”指控被迫流亡，次年病逝于优卑亚岛。</p >
+                </div>
+            </div>
+        </section>
+
+        <section class="section theory-section">
+            <h2>核心思想与学术贡献</h2>
+            <ul class="theory-list">
+                <li><strong>哲学思想</strong>：批判柏拉图的“理念论”，提出“实体论”——认为 <strong>个别具体的事物是第一实体</strong>，理念或共相是第二实体。主张哲学的任务是探究事物的“原因”，提出“四因说”（质料因、形式因、动力因、目的因）。</li>
+                <li><strong>逻辑学</strong>：创立<strong>形式逻辑</strong>体系，著有《工具论》，提出“三段论”推理规则，奠定了西方逻辑学的基础，被称为“逻辑学之父”。</li>
+                <li><strong>伦理学</strong>：在《尼各马可伦理学》中提出 <strong>“中庸之道”</strong>——美德是过度与不足之间的平衡，幸福是人生的最高目标。</li>
+                <li><strong>政治学</strong>：著有《政治学》，主张“人是天生的政治动物”，认为国家的目的是实现公民的“至善”，并分析了君主制、贵族制、共和制等政体形式，推崇中产阶级主导的共和制。</li>
+                <li><strong>自然科学</strong>：在生物学、物理学、天文学等领域均有建树，首次对生物进行系统分类，提出“自然阶梯”理论，是近代生物学分类学的先驱。</li>
+            </ul>
+            <div class="quote">
+                “吾爱吾师，吾更爱真理。” —— 亚里士多德
+            </div>
+        </section>
+
+        <section class="section works-section">
+            <h2>核心著作</h2>
+            <p>亚里士多德一生著述颇丰，现存著作多为其吕克昂学园的讲义，后世将其整理为多个门类，以下是其代表性作品：</p >
+            <div class="works-container">
+                <div class="work-card">
+                    <h3>《工具论》</h3>
+                    <p>逻辑学著作集，包含《范畴篇》《解释篇》等，提出三段论，奠定形式逻辑基础。</p >
+                </div>
+                <div class="work-card">
+                    <h3>《形而上学》</h3>
+                    <p>哲学核心著作，探讨“存在之为存在”，系统阐述实体论与四因说。</p >
+                </div>
+                <div class="work-card">
+                    <h3>《尼各马可伦理学》</h3>
+                    <p>西方伦理学经典，提出中庸之道，论述幸福与美德的关系。</p >
+                </div>
+                <div class="work-card">
+                    <h3>《政治学》</h3>
+                    <p>政治学开山之作，分析各类政体优劣，主张共和制是理想政体。</p >
+                </div>
+                <div class="work-card">
+                    <h3>《诗学》</h3>
+                    <p>文艺理论经典，讨论悲剧、史诗的本质，提出“卡塔西斯”净化说。</p >
+                </div>
+                <div class="work-card">
+                    <h3>《物理学》</h3>
+                    <p>自然哲学著作，研究运动、时空、因果等问题，是古代物理学的集大成之作。</p >
+                </div>
+                <div class="work-card">
+                    <h3>《动物志》</h3>
+                    <p>生物学著作，记录大量动物种类与习性，是生物分类学的早期尝试。</p >
+                </div>
+                <div class="work-card">
+                    <h3>《修辞学》</h3>
+                    <p>论述演说的艺术与技巧，分析说服的逻辑与方法，对西方修辞学影响深远。</p >
+                </div>
+            </div>
+        </section>
+
+        <section class="section legacy-section">
+            <h2>历史影响与地位</h2>
+            <p>亚里士多德是<strong>百科全书式的学者</strong>，其著作涵盖哲学、逻辑学、伦理学、政治学、生物学、物理学等几乎所有学科，构建了西方第一个完整的知识体系。</p >
+            <p>中世纪时期，他的思想被托马斯·阿奎那等经院哲学家吸收，成为基督教神学的理论基础；文艺复兴后，其学说又推动了近代科学与哲学的发展。</p >
+            <p>黑格尔称他为“历史上最多才、最渊博的科学天才之一”，马克思则赞誉他是“古代最伟大的思想家”。</p >
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 亚里士多德学术研究 | 致敬西方哲学与科学的奠基人</p >
+    </footer>
+</body>
+</html>
